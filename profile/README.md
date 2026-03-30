@@ -2,6 +2,10 @@
 
 We are a group of researchers with technical and medical backgrounds working on the development and application of AI techniques for clinical applications.
 
+Some of the projects we are working on involve:
+- Development of pathology foundation model-based analysis of whole slide images in hematology
+- Development of statistical algorithms for the analysis of wearable data to predict disease risk, such as obesity.
+
 We are open to collaboration.
 
 <!--
